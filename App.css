@@ -1,0 +1,80 @@
+.App {
+  /* text-align: center; */
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+  .container{
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    background-color: grey
+  }
+    
+  
+.wether-container{
+  width: 40%;
+  padding: 30px 20px;
+  background-color: skyblue;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  align-items: flex-start;
+}
+.btn{
+  padding: 10px 20px;
+  border-radius: 10px;
+  outline: none;
+  background-color:green;
+}
+ .city{
+   width: 100%;
+   height:40px;
+   border-radius: 10px;
+   border: 1px solid gray;
+   text-indent: 20px;
+ }
+  .poke-card{
+    width: 60%;
+    padding: 30px 20px;
+    background-color: gray;
+   
+    
+  }
+  .one-poke{
+    width: 100%;
+    /* background-color: yellowgreen; */
+   
+  }
